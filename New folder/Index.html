@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Your Favorite Food</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Favorite Food</h1>
+        <h2>Welcome to my website! Share your favorite food with everyone</h2>
+        
+        <div class="form-container">
+            <form name="commentform">
+                <label for="comment">
+                    Your Name:
+                    <input id="comment" type="text" name="comment" placeholder="Enter your name"/>
+                </label>
+                
+                <label for="from">
+                    Favorite Food:
+                    <input id="from" type="text" name="from" placeholder="What's your favorite food?"/>
+                </label>
+                
+                <input type="submit" value="Share Your Favorite Food"/>
+            </form>
+        </div>
+
+        <div class="stats-section">
+            <h3>Food Statistics</h3>
+            <div id="foodStats">
+                <div class="no-stats">No data yet. Add some favorite foods to see statistics!</div>
+            </div>
+        </div>
+
+        <div class="comments-section">
+            <h3>Everyone's Favorite Foods</h3>
+            <div id="commentlist">
+                <div class="no-comments">No favorite foods shared yet. Be the first!</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
